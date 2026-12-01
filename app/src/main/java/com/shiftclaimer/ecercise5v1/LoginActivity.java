@@ -11,8 +11,9 @@ import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 
 /**
- * Login screen. After validation, "Log in (employee)" opens the Employee screens
- * and "Log in (manager)" opens the Manager screens (role-based access).
+ * Login screen.
+ * After validation, "Log in as employee" opens the Employee screens
+ *  "Log in as manager" opens the Manager screens (role-based access).
  */
 public class LoginActivity extends AppCompatActivity {
 
