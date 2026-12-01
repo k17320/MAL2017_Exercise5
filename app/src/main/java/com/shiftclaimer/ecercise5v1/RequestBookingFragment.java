@@ -13,7 +13,7 @@ import androidx.navigation.fragment.NavHostFragment;
 
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 
-/** Employee: confirm the details of a booking request (date/time are pre-filled from the search). */
+/** Employee can confirm the details of a booking request (date and time will display from the search). */
 public class RequestBookingFragment extends Fragment {
 
     private String roomName = "";

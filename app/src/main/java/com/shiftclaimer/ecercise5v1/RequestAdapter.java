@@ -13,7 +13,7 @@ import com.google.android.material.button.MaterialButton;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Manager list of booking / cancellation requests with Approve and Reject buttons. */
+/** Manager list of booking or cancellation requests with Approve and Reject buttons. */
 public class RequestAdapter extends RecyclerView.Adapter<RequestAdapter.RequestViewHolder> {
 
     public interface Listener {

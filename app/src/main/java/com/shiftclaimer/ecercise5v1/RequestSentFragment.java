@@ -11,7 +11,7 @@ import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 import androidx.navigation.fragment.NavHostFragment;
 
-/** Employee: confirmation that the request was sent and is waiting for the manager. */
+/** Employee can confirmation that the request was sent and is waiting for the manager approve. */
 public class RequestSentFragment extends Fragment {
 
     @Nullable
