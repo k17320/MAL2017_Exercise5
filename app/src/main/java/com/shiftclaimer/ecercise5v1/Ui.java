@@ -3,7 +3,7 @@ package com.shiftclaimer.ecercise5v1;
 import android.graphics.drawable.GradientDrawable;
 import android.widget.TextView;
 
-/** Small helpers for the coloured status tags (text + colour, never colour alone). */
+
 final class Ui {
 
     static final int GREEN_BG = 0xFFC0DD97;
