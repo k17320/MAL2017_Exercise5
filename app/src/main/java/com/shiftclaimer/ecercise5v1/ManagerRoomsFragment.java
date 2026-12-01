@@ -15,8 +15,9 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.google.android.material.chip.Chip;
 
 /**
- * Manager: status of every room (Booked / Vacant) at the selected time.
- * Tapping a vacant room opens the Book screen; tapping a booked room opens the conflict screen.
+ * Manager can view status of every room (Booked or Vacant) at the selected time.
+ * Tapping a avaliable room opens the Book screen
+ * tapping a booked room opens the conflict screen.
  */
 public class ManagerRoomsFragment extends Fragment {
 

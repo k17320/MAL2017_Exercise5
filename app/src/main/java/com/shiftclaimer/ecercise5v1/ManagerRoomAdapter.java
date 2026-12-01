@@ -11,7 +11,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Manager room status list: every room with a Booked / Vacant tag for the selected time. */
+/** Manager room status list: every room with a Booked or Vacant tag for the selected time. */
 public class ManagerRoomAdapter extends RecyclerView.Adapter<ManagerRoomAdapter.StatusViewHolder> {
 
     public interface Listener {

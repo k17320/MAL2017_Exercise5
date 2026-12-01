@@ -19,7 +19,8 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
-/** Manager: book a room for themselves or on behalf of an employee. */
+/** Manager can book a room for themselves or on behalf of an employee. */
+/** behalf as ali or sam or mei**/
 public class ManagerBookFragment extends Fragment {
 
     private Spinner roomSpinner;

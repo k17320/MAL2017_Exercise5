@@ -18,7 +18,7 @@ import com.google.android.material.snackbar.Snackbar;
 
 import java.util.List;
 
-/** Manager: approve or reject booking requests and cancellation requests from employees. */
+/** Manager can approve or reject booking requests and cancellation requests from employees. */
 public class ManagerRequestsFragment extends Fragment {
 
     private MaterialButtonToggleGroup toggleGroup;

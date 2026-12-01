@@ -12,7 +12,7 @@ import com.google.android.material.bottomnavigation.BottomNavigationView;
 import java.util.Arrays;
 import java.util.HashSet;
 
-/** Manager home: toolbar, bottom tabs (Rooms / Book / Requests / My bookings) and the manager graph. */
+/** Manager home such as toolbar, bottom tabs (Rooms / Book / Requests / My bookings)  */
 public class ManagerActivity extends AppCompatActivity {
 
     @Override
