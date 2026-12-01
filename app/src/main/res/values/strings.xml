@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">Office Booking</string>
+    <string name="app_title">Shared Office Booking</string>
+    <string name="login_subtitle">Log in to book meeting and seminar rooms</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login_employee">Log in (employee)</string>
+    <string name="action_login_manager">Log in (manager)</string>
+    <string name="error_email">Enter a valid email address</string>
+    <string name="error_password">Password must be at least 6 characters</string>
+    <string name="action_logout">Log Out</string>
+
+    <string name="title_rooms">Available rooms</string>
+    <string name="title_request_booking">Request booking</string>
+    <string name="title_request_sent">Request sent</string>
+    <string name="title_my_bookings">My bookings</string>
+    <string name="title_room_status">Room status</string>
+    <string name="title_book_room">Book room</string>
+    <string name="title_requests">Requests</string>
+    <string name="title_conflict">Booking conflict</string>
+
+    <string name="tab_rooms">Rooms</string>
+    <string name="tab_book">Book</string>
+    <string name="tab_requests">Requests</string>
+    <string name="tab_my_bookings">My bookings</string>
+
+    <string name="label_date_time">Date and time</string>
+    <string name="only_available">Showing only rooms available at this time</string>
+    <string name="no_rooms">No rooms available at this time. Try another time.</string>
+    <string name="room_detail">%1$s · seats %2$d</string>
+    <string name="status_available">Available</string>
+    <string name="status_booked">Booked</string>
+    <string name="status_vacant">Vacant</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_approved">Approved</string>
+    <string name="status_rejected">Rejected</string>
+    <string name="status_cancel_requested">Cancel requested</string>
+
+    <string name="from_your_search">From your search</string>
+    <string name="action_change">Change</string>
+    <string name="action_submit_request">Submit request</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="request_submitted">Request submitted</string>
+    <string name="awaiting_approval">Awaiting manager approval</string>
+    <string name="action_view_my_bookings">View my bookings</string>
+    <string name="empty_bookings">No bookings yet</string>
+    <string name="action_request_cancel">Request cancel</string>
+
+    <string name="dialog_cancel_title">Cancel this booking?</string>
+    <string name="dialog_cancel_msg">%1$s\n\nThe booking will be cancelled straight away.</string>
+    <string name="dialog_keep">Keep booking</string>
+    <string name="dialog_yes_cancel">Yes, cancel</string>
+    <string name="dialog_request_cancel_title">Request cancellation?</string>
+    <string name="dialog_request_cancel_msg">%1$s\n\nYour manager must approve this. It stays active until then.</string>
+    <string name="dialog_send_request">Send request</string>
+    <string name="conflict_dialog_title">Room not available</string>
+    <string name="conflict_dialog_msg">This room is already booked %1$s. Please choose another time or room.</string>
+    <string name="pick_date">Select date</string>
+    <string name="pick_time">Select start time</string>
+
+    <string name="label_room">Room</string>
+    <string name="label_book_for">Book for</string>
+    <string name="book_for_myself">Myself</string>
+    <string name="action_confirm_booking">Confirm booking</string>
+    <string name="booking_confirmed">Booking confirmed</string>
+    <string name="booking_confirmed_msg">%1$s\n%2$s\nBooked for: %3$s</string>
+
+    <string name="segment_booking">Booking</string>
+    <string name="segment_cancellation">Cancellation</string>
+    <string name="action_approve">Approve</string>
+    <string name="action_reject">Reject</string>
+    <string name="no_requests">No requests to show</string>
+    <string name="approve_title">Approve Booking Successful</string>
+    <string name="reject_title">Reject Booking?</string>
+    <string name="approve_cancel_title">Cancellation Approved</string>
+    <string name="reject_cancel_title">Reject Cancellation?</string>
+    <string name="dialog_book_by">Book by: %1$s\n%2$s\n%3$s</string>
+    <string name="dialog_yes_reject">Yes, reject</string>
+    <string name="dialog_close">Close</string>
+    <string name="approve_blocked">Cannot approve: the room is already booked at that time.</string>
+
+    <string name="conflict_banner">Room already booked %1$s</string>
+    <string name="conflict_try_alt">Try %1$s or %2$s</string>
+    <string name="conflict_try_time">Try %1$s or choose another room</string>
+    <string name="label_date">Date</string>
+    <string name="label_start">Start time</string>
+    <string name="label_end">End time</string>
+    <string name="action_choose_another">Choose another room</string>
+</resources>
