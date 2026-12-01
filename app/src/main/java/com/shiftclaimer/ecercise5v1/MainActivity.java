@@ -12,7 +12,7 @@ import com.google.android.material.bottomnavigation.BottomNavigationView;
 import java.util.Arrays;
 import java.util.HashSet;
 
-/** Employee home: toolbar, bottom tabs (Rooms / My bookings) and the employee navigation graph. */
+/** Employee home such as toolbar, bottom tabs (Rooms or My bookings)  */
 public class MainActivity extends AppCompatActivity {
 
     @Override
