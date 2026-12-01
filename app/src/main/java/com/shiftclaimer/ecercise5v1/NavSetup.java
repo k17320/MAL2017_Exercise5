@@ -13,7 +13,7 @@ import com.google.android.material.bottomnavigation.BottomNavigationView;
 
 import java.util.Set;
 
-/** Shared navigation set-up for the Employee and Manager home screens. */
+/** Shared navigation for both employee and Manager home screens. */
 final class NavSetup {
 
     private NavSetup() { }

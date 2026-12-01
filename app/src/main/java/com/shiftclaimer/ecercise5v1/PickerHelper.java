@@ -11,7 +11,7 @@ import java.util.Date;
 import java.util.Locale;
 import java.util.TimeZone;
 
-/** Shows a Material date picker followed by a time picker and returns the chosen TimeSlot. */
+/** Show a date picker with a time picker and returns the chosen TimeSlot. */
 final class PickerHelper {
 
     interface OnSlotPicked {

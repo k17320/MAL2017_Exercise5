@@ -17,8 +17,9 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import java.util.List;
 
 /**
- * "My bookings" for both roles.
- * Employee: Pending -> cancel straight away; Approved -> send a cancellation request.
+ * "My bookings" for both situation.
+ * Employee: Pending -> cancel straight away;
+ * Approved -> send a cancellation request.
  * Manager: Approved -> cancel straight away.
  */
 public class MyBookingsFragment extends Fragment {
