@@ -1,6 +1,6 @@
 package com.shiftclaimer.ecercise5v1;
 
-/** A bookable space (meeting room or seminar room). */
+/** Show the list of the room. */
 public class Room {
     private final String name;
     private final String type;

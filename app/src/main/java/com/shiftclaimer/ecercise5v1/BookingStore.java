@@ -3,11 +3,6 @@ package com.shiftclaimer.ecercise5v1;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * In-memory data shared by the Employee and Manager screens.
- * Exercise 5 only assesses the UI, so there is no database or backend:
- * edit the seed() method below to change the demo data.
- */
 final class BookingStore {
 
     static final String EMPLOYEE_NAME = "Sam (Employee)";
