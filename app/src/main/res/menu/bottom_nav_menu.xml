@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/roomsFragment" android:icon="@drawable/ic_rooms" android:title="@string/tab_rooms" />
+    <item android:id="@+id/myBookingsFragment" android:icon="@drawable/ic_bookings" android:title="@string/tab_my_bookings" />
+</menu>

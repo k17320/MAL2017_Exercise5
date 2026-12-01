@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Manager navigation graph -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph_manager"
+    app:startDestination="@id/managerRoomsFragment">
+
+    <fragment
+        android:id="@+id/managerRoomsFragment"
+        android:name="com.shiftclaimer.ecercise5v1.ManagerRoomsFragment"
+        android:label="@string/title_room_status"
+        tools:layout="@layout/fragment_manager_rooms">
+        <action
+            android:id="@+id/action_status_to_book"
+            app:destination="@id/managerBookFragment" />
+        <action
+            android:id="@+id/action_status_to_conflict"
+            app:destination="@id/bookingConflictFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/managerBookFragment"
+        android:name="com.shiftclaimer.ecercise5v1.ManagerBookFragment"
+        android:label="@string/title_book_room"
+        tools:layout="@layout/fragment_manager_book">
+        <action
+            android:id="@+id/action_book_to_conflict"
+            app:destination="@id/bookingConflictFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/managerRequestsFragment"
+        android:name="com.shiftclaimer.ecercise5v1.ManagerRequestsFragment"
+        android:label="@string/title_requests"
+        tools:layout="@layout/fragment_manager_requests" />
+
+    <fragment
+        android:id="@+id/managerMyBookingsFragment"
+        android:name="com.shiftclaimer.ecercise5v1.MyBookingsFragment"
+        android:label="@string/title_my_bookings"
+        tools:layout="@layout/fragment_my_bookings" />
+
+    <fragment
+        android:id="@+id/bookingConflictFragment"
+        android:name="com.shiftclaimer.ecercise5v1.BookingConflictFragment"
+        android:label="@string/title_conflict"
+        tools:layout="@layout/fragment_booking_conflict" />
+</navigation>

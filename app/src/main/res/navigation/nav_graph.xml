@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Employee navigation graph -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/roomsFragment">
+
+    <fragment
+        android:id="@+id/roomsFragment"
+        android:name="com.shiftclaimer.ecercise5v1.RoomsFragment"
+        android:label="@string/title_rooms"
+        tools:layout="@layout/fragment_rooms">
+        <action
+            android:id="@+id/action_rooms_to_request"
+            app:destination="@id/requestBookingFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/requestBookingFragment"
+        android:name="com.shiftclaimer.ecercise5v1.RequestBookingFragment"
+        android:label="@string/title_request_booking"
+        tools:layout="@layout/fragment_request_booking">
+        <action
+            android:id="@+id/action_request_to_sent"
+            app:destination="@id/requestSentFragment"
+            app:popUpTo="@id/roomsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/requestSentFragment"
+        android:name="com.shiftclaimer.ecercise5v1.RequestSentFragment"
+        android:label="@string/title_request_sent"
+        tools:layout="@layout/fragment_request_sent">
+        <action
+            android:id="@+id/action_sent_to_bookings"
+            app:destination="@id/myBookingsFragment"
+            app:popUpTo="@id/roomsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/myBookingsFragment"
+        android:name="com.shiftclaimer.ecercise5v1.MyBookingsFragment"
+        android:label="@string/title_my_bookings"
+        tools:layout="@layout/fragment_my_bookings" />
+</navigation>
